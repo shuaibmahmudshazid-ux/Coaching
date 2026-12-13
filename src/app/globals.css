@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f8fafc;
+  --text-ink: #172033;
+  --navy-primary: #0e1b38;
+  --electric-blue: #2563eb;
+  --amber-accent: #f59e0b;
+  --font-inter: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-bangla: 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-ink);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+}
+
+.font-bangla {
+  font-family: var(--font-bangla), system-ui, sans-serif;
+}
+
+.font-mono-physics {
+  font-family: var(--font-mono), monospace;
+}
+
+@layer utilities {
+  .bg-physics-blueprint {
+    background-image:
+      radial-gradient(circle at 18% 22%, rgba(37, 99, 235, 0.14), transparent 36%),
+      radial-gradient(circle at 82% 72%, rgba(245, 158, 11, 0.12), transparent 34%),
+      linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+  }
+
+  .bg-aurora-dark {
+    background-color: #060c1d;
+    background-image:
+      radial-gradient(ellipse 65% 55% at 85% 15%, rgba(37, 99, 235, 0.34), transparent 60%),
+      radial-gradient(ellipse 50% 45% at 12% 85%, rgba(245, 158, 11, 0.18), transparent 60%),
+      radial-gradient(ellipse 40% 40% at 50% 0%, rgba(34, 211, 238, 0.14), transparent 55%),
+      linear-gradient(to right, rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  }
+
+  .bg-aurora-light {
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(circle at 8% 12%, rgba(37, 99, 235, 0.07), transparent 40%),
+      radial-gradient(circle at 92% 88%, rgba(245, 158, 11, 0.07), transparent 38%),
+      radial-gradient(circle at 60% 25%, rgba(99, 102, 241, 0.05), transparent 45%);
+  }
+
+  .glass-panel-dark {
+    background: rgba(14, 27, 56, 0.68);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+  }
+}
